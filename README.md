@@ -7,10 +7,7 @@
 
 *Building systems that are secure, scalable and engineered to last.*
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+<img src="https://skillicons.dev/icons?i=java,spring,nestjs,python,kubernetes,docker&theme=dark" alt="Technology stack"/>
 
 </div>
 
@@ -24,6 +21,7 @@ I'm a software engineer passionate about what happens behind the interface — f
 - 🌱 Exploring system architecture, cybersecurity and cloud-native technologies.
 - ⚙️ Automating deployments and engineering reliable infrastructure.
 - 🧩 Passionate about design patterns, clean architecture and system design.
+- 📐 Exploring data science, particularly the mathematical and statistical models behind intelligent systems.
 - 🚀 Turning complex business requirements into practical technology solutions.
 - 💬 Ask me about Java, Spring Boot, microservices and DevOps.
 - ♟️ Away from the terminal, you'll probably find me playing chess or planning my next adventure.
@@ -32,35 +30,71 @@ I'm a software engineer passionate about what happens behind the interface — f
 
 ## 🛠️ Engineering Toolbox
 
-### Backend Engineering
+### ⚙️ Backend Engineering
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-008780?style=flat-square)
-![Microservices](https://img.shields.io/badge/Microservices-008780?style=flat-square)
+| | Technology | Application |
+|:---:|---|---|
+| <img src="https://skillicons.dev/icons?i=java" width="42"/> | **Java** | Enterprise application development |
+| <img src="https://skillicons.dev/icons?i=spring" width="42"/> | **Spring Boot** | Microservices and RESTful APIs |
+| <img src="https://skillicons.dev/icons?i=nestjs" width="42"/> | **NestJS** | Modular and scalable server-side applications |
+| <img src="https://skillicons.dev/icons?i=hibernate" width="42"/> | **Hibernate** | Object-relational mapping and persistence |
+| <img src="https://skillicons.dev/icons?i=python" width="42"/> | **Python** | Scripting, task automation and utility development |
 
-### Infrastructure & DevOps
+`REST APIs` · `Microservices` · `Distributed Systems` · `Scripting`
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
+### 🚀 Infrastructure & DevOps
 
-### Databases, Caching & Security
+| | Technology | Application |
+|:---:|---|---|
+| <img src="https://skillicons.dev/icons?i=docker" width="42"/> | **Docker** | Application containerisation |
+| <img src="https://skillicons.dev/icons?i=kubernetes" width="42"/> | **Kubernetes** | Container orchestration and scaling |
+| <img src="https://cdn.simpleicons.org/redhatopenshift/EE0000" width="42"/> | **OpenShift** | Enterprise Kubernetes platform |
+| <img src="https://skillicons.dev/icons?i=githubactions" width="42"/> | **GitHub Actions** | CI/CD and deployment automation |
+| <img src="https://skillicons.dev/icons?i=linux" width="42"/> | **Linux** | Server and infrastructure management |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/traefikproxy/traefikproxy-original.svg" width="42"/> | **Traefik** | Reverse proxy and load balancing |
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+`Containerisation` · `CI/CD` · `Cloud-native Infrastructure`
 
-### Monitoring & Observability
+### 🗄️ Databases, Caching & Security
 
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Loki](https://img.shields.io/badge/Loki-008780?style=flat-square&logo=grafana&logoColor=white)
+| | Technology | Application |
+|:---:|---|---|
+| <img src="https://skillicons.dev/icons?i=postgres" width="42"/> | **PostgreSQL** | Relational database management |
+| <img src="https://skillicons.dev/icons?i=mongodb" width="42"/> | **MongoDB** | NoSQL document storage |
+| <img src="https://skillicons.dev/icons?i=redis" width="42"/> | **Redis** | High-performance caching |
+| <img src="https://raw.githubusercontent.com/keycloak/keycloak-misc/main/logo/logo-icon.svg" width="42"/> | **Keycloak** | Identity, authentication and access management |
+
+`Data Management` · `Caching` · `Identity & Access Management`
+
+### 📡 Monitoring & Observability
+
+| | Technology | Application |
+|:---:|---|---|
+| <img src="https://skillicons.dev/icons?i=grafana" width="42"/> | **Grafana** | Monitoring dashboards and visualisation |
+| <img src="https://skillicons.dev/icons?i=prometheus" width="42"/> | **Prometheus** | Metrics collection and alerting |
+| <img src="https://cdn.simpleicons.org/grafana/F46800" width="42"/> | **Grafana Loki** | Centralised log aggregation |
+
+`Metrics` · `Centralised Logging` · `Application Monitoring`
+
+---
+
+## 📐 Exploring Data Science & Mathematical Modelling
+
+Beyond software engineering, I'm increasingly interested in the mathematics that powers data-driven decision-making and intelligent systems.
+
+My curiosity goes beyond simply using existing models and libraries. I'm interested in understanding the underlying mathematical principles, assumptions and algorithms that make these models work.
+
+| Area | Focus |
+|---|---|
+| 📊 **Probability & Statistics** | Understanding uncertainty, distributions and statistical inference |
+| 📐 **Linear Algebra** | Vectors, matrices and transformations underlying computational models |
+| ∫ **Calculus & Optimisation** | Mathematical foundations of learning algorithms and optimisation problems |
+| 📈 **Predictive Modelling** | Understanding patterns, relationships and forecasting outcomes |
+| 🧠 **Machine Learning Foundations** | Understanding the mathematics behind learning algorithms |
+| 🎲 **Stochastic Processes** | Modelling randomness and systems that evolve over time |
+| 🔢 **Numerical Methods** | Computational approaches to solving mathematical problems |
+
+*Understanding not just what a model predicts, but why it makes that prediction.*
 
 ---
 
@@ -70,25 +104,29 @@ I'm a software engineer passionate about what happens behind the interface — f
 
 My approach to software engineering revolves around:
 
-- Security by design.
-- Simplicity over unnecessary complexity.
-- Scalability without compromising reliability.
-- Automation wherever possible.
-- Observability as a fundamental requirement.
-- Continuous learning and improvement.
+- 🛡️ **Security by design** — building security into the system from the beginning.
+- 🎯 **Simplicity** — avoiding unnecessary architectural complexity.
+- 📈 **Scalability** — designing systems that accommodate growth without compromising reliability.
+- ⚡ **Automation** — eliminating repetitive manual processes.
+- 🔍 **Observability** — understanding system behaviour beyond application logs.
+- 📚 **Continuous improvement** — remaining curious and adapting to new technologies.
 
 ---
 
 ## 🌍 Areas of Interest
 
-- Enterprise & Solution Architecture
-- Distributed Systems
-- Financial Technology
-- Digital Payment Integrations
-- Cybersecurity
-- Cloud-native Infrastructure
-- High Availability & Fault Tolerance
-- Software Design Patterns
+- 🏛️ Enterprise & Solution Architecture
+- 🔗 Distributed Systems
+- 💳 Financial Technology
+- 💸 Digital Payment Integrations
+- 🔐 Cybersecurity
+- ☁️ Cloud-native Infrastructure
+- 🛡️ High Availability & Fault Tolerance
+- 🧩 Software Design Patterns
+- 📊 Data Science & Statistical Analysis
+- 📐 Mathematical & Computational Modelling
+- 🧠 Machine Learning & Intelligent Systems
+- ⚙️ Algorithm Design & Optimisation
 
 ---
 
@@ -96,17 +134,13 @@ My approach to software engineering revolves around:
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Morris-wambua&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Morris-wambua&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Morris-wambua&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Morris-wambua&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Morris-wambua&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=Morris-wambua&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
-
-## 📈 Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Morris-wambua&theme=tokyo-night&hide_border=true)
 
 ---
 
@@ -114,10 +148,21 @@ My approach to software engineering revolves around:
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:morriswambua7@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Morris-wambua)
+<a href="mailto:morriswambua7@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" alt="Email"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/Morris-wambua">
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub"/>
+</a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Morris-wambua&color=008780&style=flat-square)
+<br/>
+
+**Email** · **GitHub**
+
+[morriswambua7@gmail.com](mailto:morriswambua7@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=Morris-wambua&color=008780&style=flat-square&label=Profile+Visitors"/>
 
 </div>
 
